@@ -1,6 +1,6 @@
 # Vaibhav Maurya — Portfolio
 
-Personal portfolio website of **Vaibhav Maurya**, Developer | AI & Automation, based in India.
+Personal portfolio of **Vaibhav Maurya** — Developer | AI & Automation, India.
 
 ## Features
 
@@ -9,6 +9,7 @@ Personal portfolio website of **Vaibhav Maurya**, Developer | AI & Automation, b
 - GSAP animations
 - Glassmorphism design
 - Light theme
+- Character image
 - Responsive single-file layout (`index.html`)
 
 ## Projects
