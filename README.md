@@ -1,4 +1,4 @@
-# Vaibhav Maurya — Portfolio
+# Vaibhav Maurya — Portfolio 
 
 Personal portfolio of **Vaibhav Maurya** — Developer | AI & Automation, India.
 
